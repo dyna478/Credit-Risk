@@ -1,0 +1,21 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+env/
+venv/
+*.pyc
+*.pyo
+*.pyd
+
+# Data files (keep large/raw data out of Git)
+data/
+*.csv
+*.xlsx
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+
